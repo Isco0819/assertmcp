@@ -1,0 +1,25 @@
+{
+  "name": "assertmcp",
+  "version": "0.1.0",
+  "description": "MCP server: assert_schema, assert_safe, assert_contains",
+  "type": "module",
+  "bin": {
+    "assertmcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "ajv": "^8.17.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
